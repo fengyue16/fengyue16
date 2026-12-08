@@ -1,12 +1,120 @@
-- 👋 Hi, I’m @fengyue16
-- 👀 I’m interested in web development
-- 🌱 I’m currently learning high school
+<table>
+<tr>
+<td>
+<pre>
+    __                                  
+  / _| ___ _ __   __ _ _   _ _   _  ___ 
+ | |_ / _ \ '_ \ / _` | | | | | | |/ _ \
+ |  _|  __/ | | | (_| | |_| | |_| |  __/
+ |_|  \___|_| |_|\__, |\__, |\__,_|\___|
+                 |___/ |___/
+</pre>
+</td>
+<td align="center">
+<pre>
+                        ::                  
+                       .+=.                       
+                      :%%##.                      
+                    .=%:-:-%-.                    
+                   .#*. -: .**.                   
+                  :#-   =.   -%:                  
+                .+#.   .=:.   .#=.                
+               :%+.  .-****-.  .+#.               
+               +%.  :*+*++*+*.  .%+               
+               +%. :+**-**-**+: .@+               
+               +%. *+-+=++=+-+# .@+               
+               +@..+=+***+**+-#..@=               
+               -#*:=#=-+#*+:=#*.*%-               
+         .=.    :+%%+=+%++%+=+@%+.    .=.         
+          .#-.    .-#+**++**+#-:    .-#.          
+           .+**+---::+%=*+=%*-:---+**+.           
+   :#         .:++===+@%%#%@*====+:.         *:   
+   .@:           .:=*#@%#####*+-.           .@.   
+    =%.       .=+#+=.+%#@@#%*.-+#+=.       .*+    
+    .=%==-=-+##=:.  -%--++-:%=  .:=*#*-=-=+#*.    
+      :-====-.     :#+      =#:     .-=-==-:      
+                  .##.      .*#.                  
+                 .*#.        .*#.                 
+                 =%.          .#=                 
+                .%+            -@.                
+               .##.            .*#.               
+               =@:              :@=               
+               #*                *#               
+               %=                -%               
+               %-                :@               
+               #+                =%               
+               .:                :.               
+                                                  
+</pre>
+</td>
+</tr>
+</table>                                                                                  
+                                                                                                    
+=======================================================================================================
+##👋 Hi, I’m @fengyue16
+
 - 💞️ I’m looking to collaborate on github
 - 📫 How to reach me | mytiktok:@fengyue98
 - 😄 Pronouns: feng yue
 - ⚡ Fun fact: I'm an introvert
-  [món quà bất ngờ ở đây](https://panbap.github.io/galaxylovex/index.html?id=aHR0cHM6Ly9pLmliYi5jby9RRndnOUIyei8yMDczMjg5MjMxNjk4NDUxNzc2LmpwZyxodHRwczovL2kuaWJiLmNvL3lGV1REVDY0LzQxOTcyMjczMDc0OTg2NTM1NTAtMS5qcGcsaHR0cHM6Ly9pLmliYi5jby83dHdWWHI3ay9wLVdGMi1BbS1GMC1Hdy1BQUFadzgtRzVyeS1ZV1lBWVhVRVlYTWEtQUFWZ3UtUS0xLmpwZw==&texts=Y2jDumMgbeG7q25nIHNpbmggbmjhuq10IHR14buVaSAxODopKSxNb25nIGLhuqFuIGx1w7RuIGtpw6puIMSR4buLbmggduG7m2kgbOG7sWEgY2jhu41uIGPhu6dhIG3DrG5oLCBkw6FtIG3GoSwgZMOhbSBsw6BtIHbDoCBsdcO0biBt4buJbSBjxrDhu51pIHRyxrDhu5tjIG3hu41pIHRo4butIHRow6FjaC4=&music=)
-<!---
-fengyue16/fengyue16 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
+### IT Student 
+Welcome to my GitHub profile!
+I'm an IT student passionate about programming, problem-solving, and building useful applications.
+
+## 👨‍💻 About Me
+- 🎓 Information Technology Student
+- 💻 Interested in Software Development, Web Development
+- 🔐 Exploring Cybersecurity, AI and Data Science
+- 🌱 Continuously learning new technologies
+- 🎯 Working on improving my programming skills
+
+## 🎓 Education
+- Major: Information Technology
+- Focus: Programming, Software Engineering
+
+## 🛠️ Tech Stack
+**Programming Languages**
+- C++
+- Java
+- Python
+- JavaScript
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+
+**Database**
+- MySQL
+- PostgreSQL
+
+**Tools**
+- Git & GitHub
+- IntelliJ IDEA
+- VS Code
+- PyCharm
+- CodeBlocks
+- Linux skill
+
+## 🚀 Projects
+- still under development
+
+## 📚 Currently Learning
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- SQL & Database Management
+- Cybersecurity Fundamentals
+
+##🏆 CERTIFICATIONS & ACHIEVEMENTS
+- Responsive Web Design of freeCodeCamp
+- Fundamentals of Machine AWS
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/fengyue16
+
+---
+
+⭐ Thanks for visiting my profile!
+
